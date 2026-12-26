@@ -1,0 +1,24 @@
+.calm-icon { width: 1.3rem; color: var(--stamp); }
+.todos { list-style: none; }
+.todo-urgent { color: var(--late); font-weight: 800; }
+
+.cards { display: grid; gap: 1rem; }
+@media (min-width: 56rem) { .cards { grid-template-columns: 1fr 1fr; } }
+.card { display: grid; grid-template-columns: var(--margin) minmax(0, 1fr); height: 100%; color: inherit; text-decoration: none; transition: border-color var(--quick); }
+.card:hover { color: inherit; border-color: var(--pen); }
+.card:hover .card-name { color: var(--pen); }
+/* The page number of the notebook: which round it is. */
+.card-margin { display: grid; align-content: start; justify-items: center; padding-block-start: 1rem; border-inline-end: 1.5px solid var(--margin-line); color: var(--ink-soft); line-height: 1.1; }
+.card-margin strong { color: var(--ink); font-size: 1.75rem; font-weight: 700; }
+.card-margin small { font-size: var(--text-xs); }
+:lang(ur) .card-margin small { line-height: 1.9; }
+.card-margin svg { width: 1.5rem; height: 1.5rem; }
+.card-late { color: var(--late); }
+.card-body { display: grid; align-content: start; gap: 0.45rem; padding: 0.9rem 1rem 1rem; min-width: 0; }
+.card-name { font-size: var(--text-lg); font-weight: 700; line-height: 1.25; }
+:is(:lang(ur), .urdu-names) .card-name { line-height: 1.9; }
+.card-receiver { font-weight: 600; }
+.card-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.3rem 1rem; }
+.card-mine { display: inline-flex; align-items: center; gap: 0.45rem; font-size: var(--text-sm); font-weight: 600; }
+.card-mine .mark { width: 1.35rem; height: 1.35rem; }
+.card-mine .mark svg { width: 0.8rem; height: 0.8rem; }

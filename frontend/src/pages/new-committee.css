@@ -1,0 +1,21 @@
+.page > h1 + form { margin-block-start: 1.25rem; }
+.new-page { display: grid; gap: 1.5rem; align-items: start; }
+.new-sum { display: grid; grid-template-columns: var(--margin) minmax(0, 1fr); }
+.new-sum .pot-body { padding-block: 1rem; }
+.new-sum .pot-margin { padding-block-start: 1rem; }
+.new-people { display: grid; }
+.new-person { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0.75rem; padding-block: 1rem; border-block-start: 1px solid var(--rule-soft); }
+.new-person > .field:nth-child(1), .new-person > .field:nth-child(2) { grid-column: 1 / -1; }
+.new-person > .icon-button { align-self: end; }
+@media (min-width: 40rem) {
+  .new-person { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr) auto auto; }
+  .new-person > .field:nth-child(1), .new-person > .field:nth-child(2) { grid-column: auto; }
+  .new-person > .icon-button { align-self: start; margin-block-start: 1.95rem; }
+}
+@media (min-width: 62rem) {
+  .new-page { grid-template-columns: minmax(0, 1fr) 19rem; }
+  .new-sum { position: sticky; inset-block-start: 5rem; }
+}
+
+.paste-found li { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0 1rem; padding-block: 0.5rem; }
+.paste-found li + li { border-block-start: 1px solid var(--rule-soft); }

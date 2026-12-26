@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="xunit.v3" />
+  </ItemGroup>
+  <ItemGroup>
+    <Using Include="Xunit" />
+    <ProjectReference Include="..\..\src\Baari.Domain\Baari.Domain.csproj" />
+    <None Include="..\..\..\shared\draw-vectors.json" Link="draw-vectors.json" CopyToOutputDirectory="PreserveNewest" Condition="Exists('..\..\..\shared\draw-vectors.json')" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,99 @@
+*, *::before, *::after { box-sizing: border-box; }
+* { margin: 0; }
+
+html { color-scheme: light; -webkit-text-size-adjust: 100%; scroll-padding-block: 5rem; }
+
+body {
+  min-height: 100dvh;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: var(--text-md);
+  line-height: var(--leading);
+  text-wrap: pretty;
+  /* A name can be one very long word. It breaks where it has to instead of making the page wider. */
+  overflow-wrap: anywhere;
+}
+
+h1, h2, h3 { font-weight: 700; font-stretch: 108%; line-height: var(--leading-tight); text-wrap: balance; }
+h1 { font-size: var(--text-2xl); letter-spacing: -0.012em; }
+h2 { font-size: var(--text-lg); }
+h3 { font-size: var(--text-md); }
+/* Letter spacing breaks the joins between Urdu letters. */
+:is(:lang(ur), .urdu-names) :is(h1, h2, h3) { letter-spacing: 0; }
+
+a { color: var(--pen); text-underline-offset: 0.2em; }
+a:hover { color: var(--pen-press); }
+button, input, select, textarea { font: inherit; color: inherit; letter-spacing: inherit; }
+button { cursor: pointer; }
+img, svg { display: block; max-width: 100%; }
+ul, ol, dl { padding: 0; list-style: none; }
+dd { margin: 0; }
+fieldset { border: 0; padding: 0; min-width: 0; }
+legend { padding: 0; }
+
+:focus-visible { outline: 2.5px solid var(--pen); outline-offset: 2px; }
+::selection { background: var(--marker); color: var(--on-marker); }
+
+[hidden] { display: none !important; }
+
+.quiet { color: var(--ink-soft); }
+.small { font-size: var(--text-sm); }
+.nums { white-space: nowrap; font-variant-numeric: tabular-nums; }
+/* Every line of what people type goes in its own direction: an Urdu note on an English page, and the other way round. */
+.typed { unicode-bidi: plaintext; white-space: pre-line; }
+[dir='rtl'] .flip { transform: scaleX(-1); }
+
+.only-heard {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.skip-link {
+  position: fixed;
+  z-index: 50;
+  inset-block-start: 0.5rem;
+  inset-inline-start: 0.5rem;
+  padding: 0.6rem 1rem;
+  background: var(--pen);
+  color: var(--on-pen);
+  border-radius: var(--radius-control);
+  translate: 0 -200%;
+}
+.skip-link:focus { translate: 0 0; color: var(--on-pen); }
+
+/* ── Page frame ─────────────────────────────────────────────── */
+
+.page {
+  width: 100%;
+  max-width: 68rem;
+  margin-inline: auto;
+  padding: 1.5rem max(var(--gutter), env(safe-area-inset-right)) 4rem max(var(--gutter), env(safe-area-inset-left));
+}
+.page-narrow { max-width: 40rem; }
+.stack { display: grid; gap: 1.5rem; }
+.stack-close { display: grid; gap: 0.75rem; }
+.row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.75rem; }
+.row-apart { justify-content: space-between; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  body { background: #fff; }
+  .no-print, .skip-link { display: none !important; }
+  .page { max-width: none; padding: 0; }
+  /* A grid moves a long table to the next page as a whole. Blocks let it start right below the title. */
+  .stack, .stack-close { display: block; }
+  .stack > * + *, .stack-close > * + * { margin-block-start: 0.75rem; }
+}

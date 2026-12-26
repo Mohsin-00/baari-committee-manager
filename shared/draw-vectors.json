@@ -1,0 +1,378 @@
+[
+  {
+    "drawId": "ed843990-dec6-7f80-8825-ceca19210e2f",
+    "secret": "6b85ef3dff7bb6fea77cd2b8662cb19b7a6895139e8e86e307e1875e456dab7e",
+    "seal": "da3033e21000daa8b2870983d7b68c7d9d26a0367bebe674507f9ac31b3b1297",
+    "entrants": [
+      "c00023d9-0f87-7573-8e97-f8ec793e2839",
+      "e26326cf-48d2-7056-824e-6b693875f12a"
+    ],
+    "marks": [],
+    "mix": "1ec54399e887804a28425f2319713a652d9952cd9219a2fa66691214469f4ed9",
+    "order": [
+      "e26326cf-48d2-7056-824e-6b693875f12a",
+      "c00023d9-0f87-7573-8e97-f8ec793e2839"
+    ]
+  },
+  {
+    "drawId": "5aa326af-fc14-7c8f-8b4c-3750524d5394",
+    "secret": "5485cb5d03981cc3bd989290a6be33ca392c013279a5c3c3fd10a1cae57e1460",
+    "seal": "00dc54547a0c9a004c92360cef8e80bab6e3aef25a1c2c9c83f1d98dead4a764",
+    "entrants": [
+      "2b58b74f-c91f-75f0-8c17-50304d06fb41",
+      "2556388c-9275-7d45-82b7-6caa204dcea3",
+      "46d8bc62-a3ac-7690-87ee-ddd6fb695866",
+      "caca5b34-c9f3-7faf-8b02-46fbba6dda4a",
+      "968db24b-6ae6-79eb-8a7c-a5bebf5aeaac"
+    ],
+    "marks": [],
+    "mix": "4dd61d3dceb008b4345f6e314915555597a3b9b04ce75f208577ab5ffc023218",
+    "order": [
+      "2556388c-9275-7d45-82b7-6caa204dcea3",
+      "46d8bc62-a3ac-7690-87ee-ddd6fb695866",
+      "968db24b-6ae6-79eb-8a7c-a5bebf5aeaac",
+      "caca5b34-c9f3-7faf-8b02-46fbba6dda4a",
+      "2b58b74f-c91f-75f0-8c17-50304d06fb41"
+    ]
+  },
+  {
+    "drawId": "aaf1eaa6-f238-7314-86bd-255f34cb7d22",
+    "secret": "ded6c02a4bc1fb712f3b71efcb883ad5b31f4cef6a327b079573143ec9c71fb3",
+    "seal": "144d9f688f5e14f338ebb7dc873cf23f7f21c507f1d0abd15db20eeef87c3e62",
+    "entrants": [
+      "2ccd73fa-c584-7b0d-88d7-58aaecf7064a",
+      "78236db8-7224-7d4d-8839-c7ea302c2e4a",
+      "94cf4f2f-aa36-738f-8ec7-c6d807ec7c15",
+      "55888a1d-7781-7803-8361-734e7dee30fb",
+      "74277b83-8291-70e3-82e0-86e45e553e83"
+    ],
+    "marks": [
+      {
+        "memberId": "d611cf43-6ee4-727c-8173-a5011e02336d",
+        "value": "bda0906799a331ba5b3ecd966ee3a1f5"
+      },
+      {
+        "memberId": "c08efe25-1bd2-7f4a-85a2-c7e2d124dbc6",
+        "value": "afeccf9716f7d547e6a67a35c8332582"
+      },
+      {
+        "memberId": "6ba1732e-1894-75c5-8d3c-cf13072288b2",
+        "value": "4edd4ce75c9d4391f7a0289737a288c1"
+      }
+    ],
+    "mix": "94203d683d7d40f02fbcda97fcafe9569039d674b7560e087c4227460a7f7766",
+    "order": [
+      "74277b83-8291-70e3-82e0-86e45e553e83",
+      "78236db8-7224-7d4d-8839-c7ea302c2e4a",
+      "94cf4f2f-aa36-738f-8ec7-c6d807ec7c15",
+      "55888a1d-7781-7803-8361-734e7dee30fb",
+      "2ccd73fa-c584-7b0d-88d7-58aaecf7064a"
+    ]
+  },
+  {
+    "drawId": "f9dd5fde-a1ad-729e-80bf-a7b27aacb775",
+    "secret": "57bb17f3f5f52ee8b9737be34ae152fd977096ad23f2390bb80ba3084d7fa6e2",
+    "seal": "a0b01af549766ec27d2730cb490f2c5ce25f016dea3578a2ba41344dae17b0d6",
+    "entrants": [
+      "da381beb-28e3-7545-8857-67d6471411e0",
+      "3c04b06e-0ff4-75ac-878f-113e9b036255",
+      "9b7b244b-620d-7ceb-880f-ad516b745c8d",
+      "06c5feed-4e7e-772f-89a4-189d6aff19d7",
+      "7435ff3a-00b0-75ad-800e-61a7a33ce9e8",
+      "607096d4-032b-7896-8c84-30a82391305a",
+      "e57d676a-9cff-7e38-8643-d889ba5e160d",
+      "4218c49a-26a5-7cb2-8949-ffcb08725e45",
+      "8ff89bfa-b60d-7294-8b81-c62c3eb36ad9",
+      "c592804e-fa85-771a-8b86-3c373e2877a1"
+    ],
+    "marks": [
+      {
+        "memberId": "52c71beb-d1c9-7013-8d36-921d36bc0151",
+        "value": "0c472fe0e515c377958792317b1b96f7"
+      },
+      {
+        "memberId": "b627c808-28c7-78a5-83ed-fdd817ac2d98",
+        "value": "03311bbbb0590035fb5ef8c51c31f0fe"
+      },
+      {
+        "memberId": "7ed525e0-a0d6-70e0-8480-175bf69275d6",
+        "value": "423e37d3ca962bb0621cbb6f0b45069b"
+      },
+      {
+        "memberId": "930bf76a-0509-76c9-8bb6-21965dfafc84",
+        "value": "9003433d22ae62b09507326bdefac0d0"
+      },
+      {
+        "memberId": "6b9c472f-056d-77de-8c9d-950eb62bd5cf",
+        "value": "5a5893c9ec869dc58002ac6201d9360d"
+      },
+      {
+        "memberId": "f1d85577-83d0-715a-85cc-d590212fdf39",
+        "value": "424eecac42121895353c75115a735b02"
+      },
+      {
+        "memberId": "3b2343d8-17a5-7fef-85ea-4ff92cec01ed",
+        "value": "a2e294afab11cc4b19581717407de1b5"
+      },
+      {
+        "memberId": "0e117301-c6dd-7828-84ee-244b67ed1b94",
+        "value": "1d5001785e0e019354d66744a1df1a14"
+      },
+      {
+        "memberId": "9b2e65a6-c6d9-7b11-8441-b962c260e564",
+        "value": "2075473adb4b8b3932ba1eb198f57c5e"
+      },
+      {
+        "memberId": "a8e9ee5f-0fef-785f-8a09-5f046265d846",
+        "value": "39a388d5b1ebec8a4703bf751d109acb"
+      }
+    ],
+    "mix": "85cfff1cec5ccc91b51dd4fe979fd01b6f4139c2d5df01c073b3cfcf5be621a8",
+    "order": [
+      "8ff89bfa-b60d-7294-8b81-c62c3eb36ad9",
+      "c592804e-fa85-771a-8b86-3c373e2877a1",
+      "06c5feed-4e7e-772f-89a4-189d6aff19d7",
+      "7435ff3a-00b0-75ad-800e-61a7a33ce9e8",
+      "9b7b244b-620d-7ceb-880f-ad516b745c8d",
+      "3c04b06e-0ff4-75ac-878f-113e9b036255",
+      "4218c49a-26a5-7cb2-8949-ffcb08725e45",
+      "607096d4-032b-7896-8c84-30a82391305a",
+      "e57d676a-9cff-7e38-8643-d889ba5e160d",
+      "da381beb-28e3-7545-8857-67d6471411e0"
+    ]
+  },
+  {
+    "drawId": "3a6a7fcb-e96c-7a48-8cb9-ed30ef39251e",
+    "secret": "c8ce10bdf3f64984a2bb9e3b0535ce13f8bc0b62716428944ac4bdeb2c158bd1",
+    "seal": "4e3bc0c1423f935bf4ba53dfab45f2493f57e8a43a6f0809f83fe7b945a26a50",
+    "entrants": [
+      "86d86b0c-5acb-71a4-8958-770c2de99788",
+      "8fdd4432-6afa-7849-8b69-55d1413c9047",
+      "007aec1a-b587-76f8-8b01-7fbb0ea9ebfd",
+      "8f2d5c1a-5efc-7c60-8865-65d68c82ba9b",
+      "02a25ec9-622d-7193-882f-3850d0e2ca7c",
+      "7cc27d59-28fe-717e-801e-2814456402b0",
+      "526a1b0b-9711-7ef3-87dd-a3b4055df49a",
+      "70732188-55b2-7f1c-87ff-959fff1d605d",
+      "f1fa9ffe-00cb-72d8-8d0d-48e014c36304",
+      "d453551b-d76b-71ed-80c0-9ca9ed1abad2",
+      "17007f72-1b1b-7c72-8697-31b69e764d3a",
+      "293bd4d5-7c20-7a9d-888c-c3679261f66d",
+      "6dbf788e-b9ed-77a2-8210-127b1cee6f80"
+    ],
+    "marks": [
+      {
+        "memberId": "ce6b394d-ea0d-7ae8-888c-005e6a750123",
+        "value": "05bed1ea8c4fdd084aaecd907fceafbb"
+      }
+    ],
+    "mix": "f8774169b4985f483626a944afd154511a24d386389b10d7639f62a0bafd2d44",
+    "order": [
+      "17007f72-1b1b-7c72-8697-31b69e764d3a",
+      "86d86b0c-5acb-71a4-8958-770c2de99788",
+      "02a25ec9-622d-7193-882f-3850d0e2ca7c",
+      "70732188-55b2-7f1c-87ff-959fff1d605d",
+      "6dbf788e-b9ed-77a2-8210-127b1cee6f80",
+      "293bd4d5-7c20-7a9d-888c-c3679261f66d",
+      "f1fa9ffe-00cb-72d8-8d0d-48e014c36304",
+      "7cc27d59-28fe-717e-801e-2814456402b0",
+      "d453551b-d76b-71ed-80c0-9ca9ed1abad2",
+      "007aec1a-b587-76f8-8b01-7fbb0ea9ebfd",
+      "8fdd4432-6afa-7849-8b69-55d1413c9047",
+      "526a1b0b-9711-7ef3-87dd-a3b4055df49a",
+      "8f2d5c1a-5efc-7c60-8865-65d68c82ba9b"
+    ]
+  },
+  {
+    "drawId": "5135b12d-22ef-7fed-8772-cbcdab1d97ee",
+    "secret": "51a449a0fd6d4608bf5497ec8ad798872a0f01611b2d408ec75cbea83f4c9bf4",
+    "seal": "eccb04b5862bdc05b7caf245853cf28c0dd4491fa2e4173af10c1d1b3af0a8e5",
+    "entrants": [
+      "ecf3ab7b-cb09-765e-8237-0d159e4c0a71",
+      "8af6dffb-bc9c-7ce3-85bf-16e8cc82880c",
+      "1fa2a5e3-ef6e-77eb-8549-a9d211efedd9",
+      "97ef90a1-fa1f-7fbc-88cd-172b0511b702",
+      "a6f674ed-39d9-7530-8a41-9d5edf3168b8",
+      "086e9296-55ef-7f75-8fbb-1ff64c1203d7",
+      "7720f27d-3262-7cc2-80c9-ae72b8eb2d4f",
+      "f19a960f-21de-7c5f-865e-ffccff42ddb9",
+      "af0df60d-af4a-7b56-8c08-2e58f6a146d5",
+      "2bfbd7b5-53af-7bfc-828e-a0ec59ae63c3",
+      "53ef7060-cd5f-7aa0-8aec-0335565b41b5",
+      "93f5118f-6f27-72f9-8440-2e89dbeed036",
+      "113c0313-c332-7cef-8ec3-28f2b2efcff2",
+      "7bffa6de-b7be-7f9a-846c-c52f4075d7d7",
+      "f6c9d1cb-4efc-7330-8a4f-c49ca19dfa4b",
+      "f2c3d28e-56c9-7053-847b-7022d5898289",
+      "17893149-639b-7a83-85e0-a7366f102acc",
+      "1be76fda-7de9-76e4-8d76-b7ba14927c92",
+      "3a590587-e61a-77b4-8a5d-269fd91ccffe",
+      "87ea24be-6434-7616-8b5a-04018ffd028c",
+      "3cc2a7f9-3695-7849-8a50-c37af544d3f2",
+      "50ca66e8-1246-7d56-8e8d-b1205b5706e8",
+      "89fdcd89-4200-7286-892b-90d014cdeabc",
+      "1cdeee7c-d6ce-7174-8001-07fbecbb170a",
+      "91e14466-6ffa-798e-8312-d1e3c9b9f3a0",
+      "b71cd003-98ee-7133-8ec2-c60e65f1f6fe",
+      "73dc55e1-f748-7fc7-83f9-975097762deb",
+      "962e788e-b35b-7018-8d28-e3b6138b5cc7",
+      "d5656eb0-b083-7fb4-8fc6-28fe4936fafe",
+      "0b02fd79-34c8-77e3-85a0-523a59ae1df2",
+      "e8607150-892f-7eac-88fe-259a67f68d1f",
+      "d95f3ed4-68ef-7fcd-8037-b06a525e2360",
+      "dd0d962a-378b-796b-89db-72efd4c31e0e",
+      "ef115e09-6c05-77bf-825f-98758c66756b",
+      "e4c24997-784e-742f-8dba-7102e229cd04",
+      "bb8bebb6-9944-71ce-8cf4-c6c233056bc5",
+      "1a2c4376-f3a2-7cb6-8c64-cf109a6a1c4a",
+      "38ba47f4-ea9f-73b6-8f14-e968c3ba5da9",
+      "10027eaa-4657-72dd-8827-e2aabf8f010f",
+      "f4462387-157e-70d5-83ba-ccd8d85f3aca",
+      "b1305b0c-fd4d-793e-8b29-e4346883955a",
+      "53d5a962-73f6-722e-8b7b-908159e9e4d1",
+      "7d7c2224-cd5b-725f-8033-dde643e48319",
+      "5b25b951-2cb4-736b-8ff8-bc7f9367dbb8",
+      "446a6b15-b18a-7e63-825f-6340434de4cb",
+      "ffe81b7b-7c8b-7b0d-889e-ce88a8726431",
+      "e0fdbfa9-beff-7507-8566-74b56174c6ff",
+      "3073be3c-e775-7e29-848c-531c297f76b3",
+      "8359eaca-283b-7675-8a34-fc6baa84f191",
+      "ddd3abc9-f5df-757b-89d7-be6b9e3b4492"
+    ],
+    "marks": [
+      {
+        "memberId": "2e5df646-e991-7f85-89f1-648f25c7093e",
+        "value": "15144abaf16f24768ddf508b3c328f41"
+      },
+      {
+        "memberId": "b608fc11-5020-75ca-882c-ee09e1313560",
+        "value": "6b71950cd715d2b70e2e8c4c3918dd08"
+      },
+      {
+        "memberId": "f430d23c-64ff-74d9-81c2-f5d5d94d72cd",
+        "value": "ec43032ed46e9881e8244608b964d748"
+      },
+      {
+        "memberId": "3428693e-0a75-7b3f-83b8-471ed2b3df0f",
+        "value": "5cabc23cfa705278f3c36442ac8a7128"
+      },
+      {
+        "memberId": "2863a3cf-6b94-778b-8a78-5ac5b10a405e",
+        "value": "073efc96e275f26d1a6dd48077f8ff53"
+      },
+      {
+        "memberId": "23c41196-dbd5-7b7a-8596-a4a2aa80b050",
+        "value": "57192000d1e47f5ba13ed769247cca6e"
+      },
+      {
+        "memberId": "a054d79e-01ae-778a-8322-9a380d908b63",
+        "value": "df0d507a8387ac8a10b4539fa8132e5c"
+      },
+      {
+        "memberId": "4e63beac-4d0f-7631-8c47-3054b37e9b19",
+        "value": "7037c72dbf77e09b2cf2fb9a0bd108f1"
+      },
+      {
+        "memberId": "77681910-9323-7377-87e5-e695c77a3afa",
+        "value": "ea21f1f5a7f784ce78dcee29d2b3bfe5"
+      },
+      {
+        "memberId": "b6cd51c0-dcc5-7116-82b6-ea608c1e14b3",
+        "value": "9e76c0e55bdf8c78406d6c2531187fdb"
+      },
+      {
+        "memberId": "84720d52-4b80-727d-894b-e5ca633b1dcc",
+        "value": "d7115c14016ad562016716ffa48e0e7c"
+      },
+      {
+        "memberId": "83fdb3c2-892b-73ed-81ae-af532c4436ce",
+        "value": "18dc9e985d8cc241485d5d6b92ffc13f"
+      },
+      {
+        "memberId": "f7cd57de-f356-7218-8e55-da29aaf3c547",
+        "value": "14d88af08a502cc60bc85253d4ab0e33"
+      },
+      {
+        "memberId": "50be4a82-1cc5-7223-8b3f-41da577505b5",
+        "value": "0dd3b8bb99e164f732f0856bf661a9a9"
+      },
+      {
+        "memberId": "a71240d0-ebb5-7c67-87d1-3da8c58a9442",
+        "value": "92d8f6113d445ea22682e83432220e64"
+      },
+      {
+        "memberId": "c1fbb5c1-0bf1-7df8-8a68-f51eacf2957c",
+        "value": "5485a7757f7b8d0a01a4b54087da9150"
+      },
+      {
+        "memberId": "04eb36da-ffed-7b4d-8ae7-e0156e1faa06",
+        "value": "9f3fce57334829a24d7f64a075f0ffbe"
+      },
+      {
+        "memberId": "130d17a2-01ea-7fdc-878d-f26e076c11ae",
+        "value": "af65a6d9ec2e2cf83c447a024b715660"
+      },
+      {
+        "memberId": "de9d3d84-3581-70b4-8637-a89b3d0b1fdb",
+        "value": "ea54631e7ae06e0da64b532224ee482d"
+      },
+      {
+        "memberId": "e4445c0f-6d10-77cf-8238-2fe9a049c8ee",
+        "value": "dab554c6e18a821360043362aceadb5f"
+      }
+    ],
+    "mix": "0b2f34f826a3f8193674d2158d5e305546dce3c72bf185911d68a408876739b6",
+    "order": [
+      "1a2c4376-f3a2-7cb6-8c64-cf109a6a1c4a",
+      "e4c24997-784e-742f-8dba-7102e229cd04",
+      "e8607150-892f-7eac-88fe-259a67f68d1f",
+      "50ca66e8-1246-7d56-8e8d-b1205b5706e8",
+      "53d5a962-73f6-722e-8b7b-908159e9e4d1",
+      "38ba47f4-ea9f-73b6-8f14-e968c3ba5da9",
+      "87ea24be-6434-7616-8b5a-04018ffd028c",
+      "53ef7060-cd5f-7aa0-8aec-0335565b41b5",
+      "d95f3ed4-68ef-7fcd-8037-b06a525e2360",
+      "a6f674ed-39d9-7530-8a41-9d5edf3168b8",
+      "89fdcd89-4200-7286-892b-90d014cdeabc",
+      "10027eaa-4657-72dd-8827-e2aabf8f010f",
+      "8359eaca-283b-7675-8a34-fc6baa84f191",
+      "7d7c2224-cd5b-725f-8033-dde643e48319",
+      "3a590587-e61a-77b4-8a5d-269fd91ccffe",
+      "f2c3d28e-56c9-7053-847b-7022d5898289",
+      "ffe81b7b-7c8b-7b0d-889e-ce88a8726431",
+      "1be76fda-7de9-76e4-8d76-b7ba14927c92",
+      "bb8bebb6-9944-71ce-8cf4-c6c233056bc5",
+      "f6c9d1cb-4efc-7330-8a4f-c49ca19dfa4b",
+      "af0df60d-af4a-7b56-8c08-2e58f6a146d5",
+      "b1305b0c-fd4d-793e-8b29-e4346883955a",
+      "91e14466-6ffa-798e-8312-d1e3c9b9f3a0",
+      "f4462387-157e-70d5-83ba-ccd8d85f3aca",
+      "e0fdbfa9-beff-7507-8566-74b56174c6ff",
+      "d5656eb0-b083-7fb4-8fc6-28fe4936fafe",
+      "5b25b951-2cb4-736b-8ff8-bc7f9367dbb8",
+      "446a6b15-b18a-7e63-825f-6340434de4cb",
+      "1cdeee7c-d6ce-7174-8001-07fbecbb170a",
+      "17893149-639b-7a83-85e0-a7366f102acc",
+      "8af6dffb-bc9c-7ce3-85bf-16e8cc82880c",
+      "ecf3ab7b-cb09-765e-8237-0d159e4c0a71",
+      "3073be3c-e775-7e29-848c-531c297f76b3",
+      "73dc55e1-f748-7fc7-83f9-975097762deb",
+      "ddd3abc9-f5df-757b-89d7-be6b9e3b4492",
+      "7bffa6de-b7be-7f9a-846c-c52f4075d7d7",
+      "ef115e09-6c05-77bf-825f-98758c66756b",
+      "dd0d962a-378b-796b-89db-72efd4c31e0e",
+      "1fa2a5e3-ef6e-77eb-8549-a9d211efedd9",
+      "2bfbd7b5-53af-7bfc-828e-a0ec59ae63c3",
+      "0b02fd79-34c8-77e3-85a0-523a59ae1df2",
+      "962e788e-b35b-7018-8d28-e3b6138b5cc7",
+      "086e9296-55ef-7f75-8fbb-1ff64c1203d7",
+      "f19a960f-21de-7c5f-865e-ffccff42ddb9",
+      "93f5118f-6f27-72f9-8440-2e89dbeed036",
+      "3cc2a7f9-3695-7849-8a50-c37af544d3f2",
+      "113c0313-c332-7cef-8ec3-28f2b2efcff2",
+      "b71cd003-98ee-7133-8ec2-c60e65f1f6fe",
+      "97ef90a1-fa1f-7fbc-88cd-172b0511b702",
+      "7720f27d-3262-7cc2-80c9-ae72b8eb2d4f"
+    ]
+  }
+]

@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Baari.Domain/Baari.Domain.csproj" />
+    <Project Path="src/Baari.Infrastructure/Baari.Infrastructure.csproj" />
+    <Project Path="src/Baari.Api/Baari.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Baari.Domain.Tests/Baari.Domain.Tests.csproj" />
+    <Project Path="tests/Baari.Api.Tests/Baari.Api.Tests.csproj" />
+  </Folder>
+</Solution>

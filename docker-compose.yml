@@ -1,0 +1,54 @@
+# The whole site on this computer: run `docker compose up --build` and open http://localhost:8080
+# For real use, copy .env.example to .env first.
+name: baari
+
+services:
+  app:
+    build: .
+    ports:
+      - "${BAARI_LISTEN:-127.0.0.1}:${BAARI_PORT:-8080}:8080"
+    environment:
+      ConnectionStrings__Db: Host=db;Database=baari;Username=baari;Password=${DB_PASSWORD:-baari}
+      App__Url: ${BAARI_URL:-http://localhost:${BAARI_PORT:-8080}}
+      ASPNETCORE_FORWARDEDHEADERS_ENABLED: ${BAARI_BEHIND_PROXY:-false}
+      Seed__Demo: ${BAARI_DEMO:-true}
+      Smtp__Host: ${SMTP_HOST:-mail}
+      Smtp__Port: ${SMTP_PORT:-1025}
+      Smtp__RequireTls: ${SMTP_REQUIRE_TLS:-false}
+      Smtp__User: ${SMTP_USER:-}
+      Smtp__Password: ${SMTP_PASSWORD:-}
+      Smtp__From: ${SMTP_FROM:-Baari <no-reply@baari.local>}
+    volumes:
+      - files:/data
+    depends_on:
+      db:
+        condition: service_healthy
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    restart: unless-stopped
+
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: baari
+      POSTGRES_USER: baari
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-baari}
+    volumes:
+      - database:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "--username", "baari", "--dbname", "baari"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+
+  # Catches emails instead of sending them, so nothing leaves this computer. Read them on http://localhost:8025
+  mail:
+    image: axllent/mailpit:v1.35
+    ports:
+      - "127.0.0.1:8025:8025"
+    restart: unless-stopped
+
+volumes:
+  files:
+  database:

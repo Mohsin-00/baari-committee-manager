@@ -1,0 +1,25 @@
+{
+  "name": "baari",
+  "private": true,
+  "type": "module",
+  "description": "Baari, a committee (BC) manager: shared payment record, live draw, automatic reminders.",
+  "scripts": {
+    "setup": "npm ci && npm ci --prefix frontend && dotnet restore backend/Baari.slnx",
+    "dev": "node scripts/dev.mjs",
+    "test": "node scripts/test.mjs",
+    "build": "node scripts/build.mjs",
+    "db": "node scripts/database.mjs",
+    "reset": "node scripts/reset.mjs"
+  },
+  "devDependencies": {
+    "embedded-postgres": "17.12.0-beta.19",
+    "pg": "^8.23.1"
+  },
+  "allowScripts": {
+    "@embedded-postgres/darwin-arm64": false,
+    "@embedded-postgres/darwin-x64": false,
+    "@embedded-postgres/linux-arm64": false,
+    "@embedded-postgres/linux-x64": false,
+    "@embedded-postgres/windows-x64": false
+  }
+}

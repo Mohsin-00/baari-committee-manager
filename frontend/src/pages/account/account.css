@@ -1,0 +1,4 @@
+.account { display: grid; gap: 1.25rem; max-width: 29rem; padding-block-start: clamp(1.5rem, 7vh, 4rem); }
+.account-sheet { padding-block: 1.5rem; display: grid; gap: 1rem; }
+.account-below { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 1.5rem; }
+.account-below a { display: inline-flex; align-items: center; min-height: 2.5rem; font-weight: 600; }

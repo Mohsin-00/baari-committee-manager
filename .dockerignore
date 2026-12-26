@@ -1,0 +1,16 @@
+# Only what the image is built from.
+*
+!backend/global.json
+!backend/Directory.Build.props
+!backend/Directory.Packages.props
+!backend/src
+!frontend
+!shared
+**/node_modules
+**/dist
+**/bin
+**/obj
+**/App_Data
+**/wwwroot
+**/*.tsbuildinfo
+**/.env

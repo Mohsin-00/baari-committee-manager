@@ -1,0 +1,18 @@
+# Dependencies and build output
+node_modules/
+dist/
+bin/
+obj/
+*.tsbuildinfo
+
+# Local data: database files, payment proofs, signing key, test emails
+.data/
+App_Data/
+.env
+
+# Editors and systems
+.vs/
+.idea/
+*.user
+.DS_Store
+Thumbs.db

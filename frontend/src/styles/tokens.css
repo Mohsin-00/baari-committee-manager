@@ -1,0 +1,108 @@
+/*
+  Everyone's copy of the register: cool ruled paper, ballpoint blue, the red line down the margin,
+  a green stamp for paid and a yellow highlighter for what still needs checking.
+*/
+:root {
+  --paper: #eff3fa;
+  --sheet: #ffffff;
+  --raised: #f6f8fd;
+  --rule: #cbd6ea;
+  --rule-soft: #e1e8f4;
+  --field: #7785a6;
+  --ink: #141c33;
+  --ink-soft: #4c5874;
+
+  --pen: #1f3fae;
+  --pen-press: #17308a;
+  --pen-wash: #e6ecfb;
+  --on-pen: #ffffff;
+
+  --margin-line: #e58a94;
+  --late: #b3202f;
+  --late-mark: #cf3345;
+  --late-wash: #fdecee;
+  --stamp: #136a41;
+  --stamp-mark: #1a7f50;
+  --stamp-wash: #e4f5ec;
+  --marker: #ffe777;
+  --marker-mark: #e5a50a;
+  --on-marker: #3d3200;
+
+  --night: #101a3d;
+  --veil: rgb(16 24 48 / 45%);
+
+  --font: 'Anek Latin Variable', 'Noto Nastaliq Urdu Variable', system-ui, sans-serif;
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9375rem;
+  --text-md: 1.0625rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5rem;
+  --text-2xl: clamp(1.625rem, 1.3rem + 1.4vw, 2.125rem);
+  --text-3xl: clamp(2.125rem, 1.5rem + 3vw, 3.5rem);
+  --leading: 1.5;
+  --leading-tight: 1.15;
+
+  --gutter: 1rem;
+  --margin: 3.25rem;
+  --target: 2.75rem;
+  --radius: 4px;
+  --radius-control: 7px;
+
+  --quick: 140ms;
+  --calm: 260ms;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+@media (min-width: 48rem) {
+  :root { --gutter: 1.5rem; --margin: 3.75rem; }
+}
+
+/* An English page with Urdu names on it. See UrduNames.tsx. */
+:root.urdu-names { --leading: 1.8; --leading-tight: 1.75; }
+
+/* Nastaliq hangs from the line instead of sitting on it, so it needs far more room. */
+:root[lang='ur'] {
+  --leading: 2.15;
+  --leading-tight: 1.95;
+  --text-xs: 0.8125rem;
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: clamp(1.375rem, 1.2rem + 1vw, 1.75rem);
+  --text-3xl: clamp(1.75rem, 1.3rem + 2vw, 2.625rem);
+  --target: 3rem;
+}
+
+@media screen {
+  :root[data-theme='dark'] {
+    color-scheme: dark;
+    --paper: #0d1322;
+    --sheet: #151d31;
+    --raised: #1c2640;
+    --rule: #2b3856;
+    --rule-soft: #222d47;
+    --field: #6b7a9f;
+    --ink: #e8edfa;
+    --ink-soft: #a5b1cd;
+
+    --pen: #9db2ff;
+    --pen-press: #bccaff;
+    --pen-wash: #202d55;
+    --on-pen: #0d1322;
+
+    --margin-line: #8d4452;
+    --late: #ff9aa3;
+    --late-mark: #e0525f;
+    --late-wash: #3a1a24;
+    --stamp: #74dba9;
+    --stamp-mark: #2f9e6b;
+    --stamp-wash: #12332a;
+    --marker: #f2d54b;
+    --marker-mark: #c4920f;
+    --on-marker: #2b2300;
+
+    --night: #0a1029;
+    --veil: rgb(3 6 14 / 65%);
+  }
+}
